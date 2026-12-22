@@ -12,6 +12,12 @@ Preprints and an automatically indexed view are also available on my [Google Sch
 
 ## Publications
 
+### 2027
+
+1. **Ming Li**\*, Chenguang Wang\*, Xirui Li, Xinyue Zeng, Dianqi Li, Peng Shi, Dawei Zhou, Tianyi Zhou, "How Can Rhetoric Reward-Hack AI Reviewers? Dissecting Rhetorical Sensitivity in AI-Based Peer Review", The Fifteenth International Conference on Learning Representations (**ICLR**), 2027. [PDF](https://arxiv.org/pdf/2608.08975), [CODE](https://github.com/MingLiiii/Dissecting_AI_Reviews)
+
+1. Yaochen Wang\*, Chenguang Wang\*, **Ming Li**\*, Haomin Zhuang, Xinyue Zeng, Han Chen, Kwesi Adu Cobbina, Dang Nguyen, Dianqi Li, Dawei Zhou, Tianyi Zhou, "Can AI Reviewers See Your Efforts to Improve Your Paper? A Large-Scale Study of Paper Revision Trajectories", The Fifteenth International Conference on Learning Representations (**ICLR**), 2027. [PDF](https://arxiv.org/pdf/2611.02244), [CODE](https://github.com/c-steve-wang/PaperTrace)
+
 ### 2026
 
 1. **Ming Li**\*, Chenrui Fan\*, Yize Cheng\*, Soheil Feizi, Tianyi Zhou, "Schoenfeld's Anatomy of Mathematical Reasoning by Language Models", Annual Meeting of the Association for Computational Linguistics (**ACL**) <span class="pub-oral" style="color: #c1121f; font-weight: 700;">Oral</span>, <span class="pub-oral" style="color: #c1121f; font-weight: 700;">SAC Highlight</span>, 2026. [PDF](https://arxiv.org/pdf/2512.19995), [CODE](https://github.com/MingLiiii/ThinkARM)
